@@ -226,9 +226,9 @@ body.cart-open .cart{transform:none;visibility:visible}
   </div>
 </header>
 
-<a class="promo" href="#calcetas" aria-label="Promoción: 2 pares de calcetas por $180">
-  <div class="promo-info"><span>Calcetas $100 el par</span><span class="save">Ahorras $20</span></div>
-  <div class="promo-main"><span class="dot" aria-hidden="true"></span><span class="pm-t"><span>2 pares de calcetas</span> <span>por <em>$180</em></span></span><span class="dot" aria-hidden="true"></span></div>
+<a class="promo" href="#calcetas" aria-label="Black Friday: 2 pares de calcetas por $150">
+  <div class="promo-info"><span>Black Friday</span><span class="save">Ahorras $50</span></div>
+  <div class="promo-main"><span class="dot" aria-hidden="true"></span><span class="pm-t"><span>2 pares de calcetas</span> <span>por <em>$150</em></span></span><span class="dot" aria-hidden="true"></span></div>
   <img class="promo-logo" src="assets/logo-hueso.png" alt="">
 </a>
 
@@ -376,7 +376,7 @@ body.cart-open .cart{transform:none;visibility:visible}
     blanca:{name:'Calceta antideslizante blanca',sub:'Calceta deportiva',price:100,img:'assets/blanca.jpg',sock:true},
     mangas:{name:'Mangas negras',sub:'Mangas deportivas para brazo',price:150,img:'assets/mangas.jpg',sock:false}
   };
-  var PROMO_OFF=20; // 2 pares de calcetas por $180
+  var PROMO_OFF=50; // Black Friday: 2 pares de calcetas por $150
   var IG_USER='somosuups', IG_PROFILE='https://www.instagram.com/somosuups/', IG_DM='https://ig.me/m/'+IG_USER;
   var KEY='uups-carrito', state={};
   try{var saved=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in saved){if(ITEMS[k]&&saved[k]>0)state[k]=Math.min(99,Math.floor(saved[k]))}}catch(e){}
@@ -400,10 +400,10 @@ body.cart-open .cart{transform:none;visibility:visible}
     }).join('')||'<li class="cart-empty">Tu carrito está vacío.</li>';
     var off=Math.floor(socks/2)*PROMO_OFF;
     sum.innerHTML=count?('<div><span>Subtotal</span><span>'+money(sub)+'</span></div>'+
-      (off?'<div class="off"><span>Promo 2 pares de calcetas por $180</span><span>−'+money(off)+'</span></div>':'')+
+      (off?'<div class="off"><span>Black Friday: 2 pares por $150</span><span>−'+money(off)+'</span></div>':'')+
       '<div class="tot"><span>Total</span><span>'+money(sub-off)+'</span></div>'+
-      (socks%2===1?'<p>Agrega otro par de calcetas y te salen 2 por $180.</p>':'')+
-      '<button class="order" id="order">Hacer pedido<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg></button>'+
+      (socks%2===1?'<p>Agrega otro par de calcetas y te salen 2 por $150.</p>':'')+
+      '<button class="order" id="order">Pedir<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg></button>'+
       '<p class="note">Te llevamos al chat de <a href="'+IG_PROFILE+'" target="_blank" rel="noopener">@somosuups</a> en Instagram con tu pedido listo para pegar y enviar.</p>'):'';
     sum.style.display=count?'':'none';
     bagN.textContent=count||'';
@@ -417,8 +417,8 @@ body.cart-open .cart{transform:none;visibility:visible}
       lines.push('• '+q+' × '+it.name+' — '+money(q*it.price));
     });
     var off=Math.floor(socks/2)*PROMO_OFF;
-    return 'Hola UUPS!, quiero hacer este pedido:\n'+lines.join('\n')+
-      (off?'\nSubtotal: '+money(sub)+'\nPromo 2 pares de calcetas por $180: −'+money(off):'')+
+    return 'Hola UUPS!, quiero pedir:\n'+lines.join('\n')+
+      (off?'\nSubtotal: '+money(sub)+'\nBlack Friday: 2 pares por $150: −'+money(off):'')+
       '\nTotal: '+money(sub-off);
   }
   function legacyCopy(text){
