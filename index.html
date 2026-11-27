@@ -6,7 +6,7 @@
 <title>UUPS! — Calcetas antideslizantes y mangas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&family=Saira:wght@400;500;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand+SC&family=Bowlby+One&family=Saira:wght@400;500;600&family=Space+Mono:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
   --fg:#ECDEC4; --bg:#2F2A22; --muted:#A39682; --line:rgba(236,222,196,.18); --soft:#3A342B; --paper:#ECDEC4; --paper-ink:#2F2A22; --accent:#D9A066;
@@ -110,7 +110,13 @@ body.cart-open .cart{transform:none;visibility:visible}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(30,26,20,.7),rgba(30,26,20,0) 55%)}
 .hero.open{background:transparent;display:grid;place-items:center;align-content:center;gap:28px}
 .hero.open::after{display:none}
-.hero.open>img{width:min(150px,36vw);height:auto;object-fit:contain}
+.hero.open{gap:20px;padding-top:0}
+.tag{position:relative;display:block;width:min(340px,78vw);aspect-ratio:3/4;filter:drop-shadow(0 18px 18px rgba(0,0,0,.45))}
+.tag svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tag-t{position:absolute;left:12%;right:12%;top:25%;bottom:12%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-family:"Bowlby One","Arial Black",Impact,sans-serif;color:var(--paper);text-transform:uppercase;line-height:.95}
+.tag-t b{font-weight:400;font-size:clamp(46px,6.4vw,66px);text-shadow:3px 3px 0 var(--accent);letter-spacing:.005em}
+.tag-t .deal{font-size:clamp(30px,4.2vw,44px);margin-top:14px;color:var(--accent);text-shadow:none}
+.tag:hover{transform:rotate(-1.5deg)}.tag{transition:transform .3s;transform-origin:50% 0}
 .hero-copy{position:absolute;z-index:1;left:var(--pad);right:var(--pad);bottom:48px}
 .display{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(44px,5.9vw,76px);line-height:1;letter-spacing:-.005em}
 .hero-copy p{font-weight:500;margin-top:8px;max-width:620px;line-height:24px}
@@ -226,15 +232,12 @@ body.cart-open .cart{transform:none;visibility:visible}
   </div>
 </header>
 
-<a class="promo" href="#calcetas" aria-label="Black Friday: 2 pares de calcetas por $150">
-  <div class="promo-info"><span>Black Friday</span><span class="save">Ahorras $50</span></div>
-  <div class="promo-main"><span class="dot" aria-hidden="true"></span><span class="pm-t"><span>2 pares de calcetas</span> <span>por <em>$150</em></span></span><span class="dot" aria-hidden="true"></span></div>
-  <img class="promo-logo" src="assets/logo-hueso.png" alt="">
-</a>
-
 <main>
-  <section class="hero open" aria-label="UUPS!">
-    <img src="assets/logo-hueso.png" alt="UUPS!">
+  <section class="hero open" aria-label="Black Friday: 2 pares de calcetas por $150">
+    <a class="tag" href="#calcetas">
+      <svg viewBox="0 0 300 400" aria-hidden="true"><line x1="150" y1="-400" x2="150" y2="50" stroke="#ECDEC4" stroke-width="2"/><polygon points="80,22 220,22 278,90 278,378 22,378 22,90" fill="#14110D" stroke="#14110D" stroke-width="26" stroke-linejoin="round"/><circle cx="150" cy="52" r="10" fill="#4a4033"/></svg>
+      <span class="tag-t"><b>Black</b><b>Friday</b><b class="deal">2 por $150</b></span>
+    </a>
     <div class="pills"><a class="pill light" href="#calcetas">Comprar</a></div>
   </section>
 
