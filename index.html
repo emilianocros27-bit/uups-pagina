@@ -71,7 +71,6 @@ body.cart-open .cart{transform:none;visibility:visible}
 .line .shot{width:96px}
 .line b{font-weight:500;display:block}
 .line small{font-size:16px;color:var(--muted);display:block}
-.line .lp{font-family:var(--mono);font-weight:700;font-size:15px}
 .qty{display:inline-flex;align-items:center;margin-top:10px;border:1.5px solid rgba(236,222,196,.4);border-radius:30px;height:36px}
 .qty button{width:36px;height:33px;display:grid;place-items:center;border-radius:30px}
 .qty button:hover{background:var(--soft)}
@@ -147,7 +146,10 @@ body.cart-open .cart{transform:none;visibility:visible}
 .meta{padding:12px 0 0;line-height:24px}
 .meta b{display:block;font-weight:500}
 .meta span{display:block;color:var(--muted)}
-.meta .price{color:var(--fg);font-family:var(--mono);font-weight:700;font-size:15px;margin-top:8px}
+.price,.lp{position:relative;display:inline-block;background:#14110D;color:var(--paper);font-family:"Bowlby One","Arial Black",Impact,sans-serif;font-weight:400;line-height:1;clip-path:polygon(0 50%,14px 0,100% 0,100% 100%,14px 100%);filter:none;text-shadow:2px 2px 0 var(--accent)}
+.price::before,.lp::before{content:"";position:absolute;left:10px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:#4a4033}
+.meta .price{font-size:20px;padding:9px 14px 8px 26px;margin-top:10px;width:max-content}
+.line .lp{font-size:15px;padding:7px 10px 6px 22px;align-self:start;height:max-content}
 .add{margin-top:12px;border:1.5px solid rgba(236,222,196,.4);height:36px;padding:0 16px;border-radius:30px;font-weight:500;transition:border-color .2s}
 .add:hover{border-color:var(--fg)}
 
